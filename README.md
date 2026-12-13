@@ -4,23 +4,23 @@ Este projeto implementa estruturas e algoritmos de grafos de forma visual e func
 
 ---
 
-## 📌 Funcionalidades
+## Funcionalidades
 
-- ✅ Criação e visualização de grafos
-- ➕ Inserção e remoção de vértices e arestas
-- 🔍 Execução de algoritmos:
+- Criação e visualização de grafos
+- Inserção e remoção de vértices e arestas
+- Execução de algoritmos:
   - Busca em Largura (BFS)
   - Busca em Profundidade (DFS)
   - Dijkstra (Menor Caminho)
-- 🎨 Interface visual com exibição dos grafos
+- Interface visual com exibição dos grafos
 
 ---
 
-## 🧪 Tecnologias usadas
+## Tecnologias usadas
 
-- 💻 Linguagem: C#
-- 🖼️ Interface: WPF
-- 🧠 Estrutura: Lista de adjacência
+- Linguagem: C#
+- Interface: WPF
+- Estrutura: Lista de adjacência
 
 ---
 
@@ -52,7 +52,7 @@ A seguir, prints do sistema funcionando:
 
 ---
 
-## 🚀 Como executar
+## Como executar
 
 1. Clone este repositório:
 
